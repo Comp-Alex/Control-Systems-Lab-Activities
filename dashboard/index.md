@@ -1,6 +1,6 @@
 # Control Systems Engineering Dashboard
 
-_Generated 2026-12-02 21:38 UTC from tracked repository files and Git history._
+_Generated 2026-12-03 12:57 UTC from tracked repository files and Git history._
 
 ## Progress overview
 
@@ -39,11 +39,11 @@ No matching tracked files detected yet.
 
 ## Recent repository activity
 
+- `2026-12-03` [`b705723`](../commit/b705723) - ci: attribute dashboard updates to Comp-Alex
+- `2026-12-02` [`3a88a01`](../commit/3a88a01) - Update engineering dashboard
 - `2026-12-01` [`78824b0`](../commit/78824b0) - Update engineering dashboard
 - `2026-11-30` [`654990d`](../commit/654990d) - Update engineering dashboard
 - `2026-11-29` [`84c8b28`](../commit/84c8b28) - Update engineering dashboard
-- `2026-11-28` [`19ffdec`](../commit/19ffdec) - Update engineering dashboard
-- `2026-11-27` [`52609dc`](../commit/52609dc) - Update engineering dashboard
 
 ---
 
