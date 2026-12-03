@@ -28,8 +28,8 @@ jobs:
       - name: Commit dashboard update
         run: |
           if [[ -n "$(git status --porcelain -- dashboard/index.md)" ]]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git config user.name "Comp-Alex"
+            git config user.email "197997915+Comp-Alex@users.noreply.github.com"
             git add dashboard/index.md
             git commit -m "Update engineering dashboard"
             git push
